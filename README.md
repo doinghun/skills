@@ -1,6 +1,6 @@
 # skills
 
-Agent skills I use every day with Claude Code and Codex, mostly inside [Conductor](https://conductor.build).
+Agent skills I use every day with Claude Code and Codex, mostly inside [Conductor](https://conductor.build) and Orca.
 
 | Skill | What it does | Needs |
 | --- | --- | --- |
@@ -8,6 +8,7 @@ Agent skills I use every day with Claude Code and Codex, mostly inside [Conducto
 | [github-screenshot-upload](skills/github-screenshot-upload) | Uploads PNG screenshots to GitHub user-attachments and returns embeddable URLs. Works on private repositories. | `gh`, `jq`, `curl` |
 | [visual-proof](skills/visual-proof) | Real before/after screenshots of a UI change from the local app, with a self-contained HTML report. | `agent-browser`, Node.js, a local Postgres |
 | [conductor-crew](skills/conductor-crew) | Runs a task through a crew of Conductor sessions: Fable plans, Opus implements, GPT reviews, Sonnet captures before/after screenshots. Works in cloud workspaces (Conductor CLI) and in local workspaces on a Mac (Conductor MCP control tools). | Conductor, Node.js |
+| [orca-crew](skills/orca-crew) | The same crew inside Orca: Fable plans, Opus implements, GPT reviews, Sonnet captures before/after screenshots, each as a supervised Orca worker. | Orca, Claude Code, Codex, Node.js |
 
 ## Install
 
